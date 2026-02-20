@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+#container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+}
+
+.pokemon-item {
+    margin-bottom: 10px;
+}
+
+.pokemon-link {
+    text-decoration: none;
+    color: rgb(207, 122, 10);
+}
+
+.pokemon-link:hover {
+    text-decoration: underline;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+#pokemon-details h2 {
+    margin-top: 0;
+}
+
+.info-block p {
+    margin: 5px 0;
+}
